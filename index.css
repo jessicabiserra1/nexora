@@ -1,0 +1,103 @@
+/* =============================================
+   NEXORA — index.css
+   Estilos exclusivos da página Home
+   ============================================= */
+
+/* ---------- Hero ---------- */
+.hero {
+    text-align: center;
+    padding: 100px 20px 80px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 16px;
+    color: #111111;
+}
+
+.hero p {
+    color: #555555;
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Botões do hero */
+.buttons {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.buttons a {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.buttons a:hover {
+    opacity: 0.88;
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: #6D5EF7;
+    color: #ffffff;
+}
+
+.btn-secondary {
+    border: 2px solid #4DA3FF;
+    color: #4DA3FF;
+    background: transparent;
+}
+
+/* ---------- Seções ---------- */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #111111;
+}
+
+section p {
+    color: #555555;
+    font-size: 16px;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ---------- Cards ---------- */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.card {
+    width: 220px;
+    padding: 24px 20px;
+    border-radius: 12px;
+    border: 1px solid #eeeeee;
+    font-size: 16px;
+    font-weight: 500;
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: default;
+}
+
+.card:hover {
+    box-shadow: 0 4px 20px rgba(109, 94, 247, 0.12);
+    transform: translateY(-3px);
+}

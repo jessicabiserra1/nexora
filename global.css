@@ -1,0 +1,85 @@
+/* =============================================
+   NEXORA — global.css
+   Estilos compartilhados por todas as páginas
+   ============================================= */
+
+/* ---------- Reset & Base ---------- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #ffffff;
+    color: #111111;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------- Header / Navbar ---------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 1px solid #eeeeee;
+    background: #ffffff;
+}
+
+.logo-nav {
+    font-weight: bold;
+    color: #6D5EF7;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #333333;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #6D5EF7;
+}
+
+/* Botão "Começar" na navbar */
+nav .btn-nav {
+    background: #6D5EF7;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin-left: 8px;
+    transition: background 0.2s;
+}
+
+nav .btn-nav:hover {
+    background: #5848d4;
+    color: #ffffff;
+}
+
+/* ---------- Main (cresce para empurrar o footer) ---------- */
+main {
+    flex: 1;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    color: #777777;
+    border-top: 1px solid #eeeeee;
+    margin-top: auto;
+}

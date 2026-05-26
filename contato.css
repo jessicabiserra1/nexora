@@ -1,0 +1,91 @@
+/* =============================================
+   NEXORA — contato.css
+   Estilos exclusivos da página Contato
+   ============================================= */
+
+/* ---------- Wrapper do formulário ---------- */
+.for {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px;
+}
+
+/* ---------- Caixa / Card do formulário ---------- */
+.caixa {
+    width: 100%;
+    max-width: 420px;
+    padding: 36px 32px;
+    border: 1px solid #d9d9d9;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.caixa h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: #111111;
+}
+
+/* ---------- Labels ---------- */
+.caixa label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 6px;
+    margin-top: 18px;
+}
+
+.caixa label:first-of-type {
+    margin-top: 0;
+}
+
+/* ---------- Inputs ---------- */
+.caixa input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #111111;
+    background: #fafafa;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+}
+
+.caixa input:focus {
+    border-color: #6D5EF7;
+    box-shadow: 0 0 0 3px rgba(109, 94, 247, 0.15);
+    background: #ffffff;
+}
+
+/* ---------- Botão Enviar ---------- */
+.botao {
+    display: block;
+    width: 100%;
+    margin-top: 28px;
+    padding: 12px;
+    background: #6D5EF7;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    font-family: inherit;
+}
+
+.botao:hover {
+    background: #5848d4;
+    transform: translateY(-1px);
+}
+
+.botao:active {
+    transform: translateY(0);
+}

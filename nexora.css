@@ -1,0 +1,51 @@
+/* =============================================
+   NEXORA — nexora.css
+   Estilos para as páginas Nexora e Quem Somos
+   ============================================= */
+
+/* ---------- Layout da página ---------- */
+.page {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    padding: 60px 40px;
+    flex-wrap: wrap;          /* responsivo em telas menores */
+}
+
+/* ---------- Bloco de texto ---------- */
+.caixa {
+    width: 40%;
+    min-width: 280px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.75;
+    word-spacing: 1px;
+    letter-spacing: 0.3px;
+    color: #222222;
+}
+
+/* ---------- Bloco logo grande ---------- */
+.logo-block {
+    padding: 5% 7%;
+    background-color: #6D5EF7;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 6rem;           /* reduzido para caber bem */
+    font-weight: bold;
+    border-radius: 12px;
+    user-select: none;
+    letter-spacing: -2px;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 768px) {
+    .caixa {
+        width: 100%;
+    }
+
+    .logo-block {
+        font-size: 3rem;
+        padding: 6% 8%;
+    }
+}
